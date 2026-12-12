@@ -13,8 +13,14 @@
 					general: "DRM"
 				},
 				fields: {
-					keysMaxRetryAttempts: "Maximální počet pokusů o opakování při získávání dešifrovacích klíčů",
-					waitOnRetryMs:        "Při opakování počkat milisekund",
+					keysMaxRetryAttempts: {
+						title:       "Maximální počet pokusů o opakování při získávání dešifrovacích klíčů",
+						description: "Počet opakování získání dešifrovacích klíčů."
+					},
+					waitOnRetryMs: {
+						title:       "Při opakování počkat milisekund",
+						description: "Doba čekání před každým opakováním, v milisekundách."
+					},
 					enableLogging:        "Povolit protokolování"
 				}
 			}

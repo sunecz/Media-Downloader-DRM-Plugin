@@ -13,8 +13,14 @@
 					general: "DRM"
 				},
 				fields: {
-					keysMaxRetryAttempts: "Maximum number of retry attempts when obtaining decryption keys",
-					waitOnRetryMs:        "On retry wait for milliseconds",
+					keysMaxRetryAttempts: {
+						title:       "Maximum number of retry attempts when obtaining decryption keys",
+						description: "Number of retries of obtaining the decryption keys."
+					},
+					waitOnRetryMs: {
+						title:       "On retry wait for milliseconds",
+						description: "Time to wait before each retry, in milliseconds."
+					},
 					enableLogging:        "Enable logging"
 				}
 			}
