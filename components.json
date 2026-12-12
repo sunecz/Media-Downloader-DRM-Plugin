@@ -1,0 +1,14 @@
+[
+  {
+    "name": "plugin.drm",
+    "version": "0.2.9-23.alpha.2",
+    "base_install_path": "resources/plugin",
+    "filename": "drm.jar",
+    "dependencies": [
+      "mp4decrypt:>=1.6.0-641,<=1.6.0-641.custom.0"
+    ],
+    "inputs": [
+      "build/drm/plugin.jar"
+    ]
+  }
+]
